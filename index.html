@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOP ALL FREE FIRE | TRUNGSANG X CHEAT 🚀</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        tab1: '#00e5ff', tab2: '#39ff14', tab3: '#ff00e6', tab4: '#ffd000',
+                    },
+                    animation: {
+                        'flicker': 'flicker 2.5s infinite alternate',
+                        'rainbow': 'rainbow 4s linear infinite',
+                        'glow-pulse': 'glowPulse 2s ease-in-out infinite',
+                        'spin-slow': 'spin 1.2s linear infinite',
+                    },
+                    keyframes: {
+                        flicker: {'0%,19%,21%,23%,25%,54%,56%,100%':{opacity:'1'},'20%,24%,55%':{opacity:'0.85'}},
+                        rainbow: {'0%':{filter:'hue-rotate(0deg)'},'100%':{filter:'hue-rotate(360deg)'}},
+                        glowPulse: {'0%,100%':{filter:'brightness(1)'},'50%':{filter:'brightness(1.35)'}}
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .text-glow-green{text-shadow:0 0 4px #39ff14,0 0 8px #39ff14,0 0 16px #00ff40,0 0 32px #00ff40,0 0 64px #00c832}
+        .rainbow-border{background:linear-gradient(90deg,#ff0000,#ff9900,#ffee00,#33ff00,#00eeff,#0044ff,#cc00ff,#ff0000);background-size:400% 400%;animation:moveRainbow 3s linear infinite}
+        @keyframes moveRainbow{0%{background-position:0% 50%}100%{background-position:400% 50%}}
+        .glow-tab1{box-shadow:0 0 8px #00e5ff,0 0 18px #00e5ff,0 0 30px #0088ffaa}
+        .glow-tab2{box-shadow:0 0 8px #39ff14,0 0 18px #39ff14,0 0 30px #00ff00aa}
+        .glow-tab3{box-shadow:0 0 8px #ff00e6,0 0 18px #ff00e6,0 0 30px #aa00ffaa}
+        .glow-tab4{box-shadow:0 0 8px #ffd000,0 0 18px #ffd000,0 0 30px #ff8800aa}
+        .card-glow{position:relative;z-index:1}
+        .card-glow::before{content:"";position:absolute;inset:-2px;background:linear-gradient(45deg,#ff0080,#ffcc00,#00ffcc,#0088ff,#cc00ff);background-size:300% 300%;animation:moveRainbow 4s linear infinite;border-radius:inherit;z-index:-1;filter:blur(6px);opacity:.9}
+    </style>
+</head>
+<body class="bg-black text-white overflow-x-hidden min-h-screen">
+
+    <!-- ✅ NHẠC NỀN - ĐÃ ĐỔI SẴN BÀI NỮ HÁT VIỆT DỄ NGHE -->
+    <!-- ⚠️ NẾU MUỐN NHẠC TRUNG THUỶ KHÔNG LỜI → XÓA // Ở DÒNG 2, BỎ // Ở DÒNG 3 -->
+    <audio id="bgMusic" loop preload="auto" volume="0.35">
+        <source src="https://archive.org/download/phuong-ly-mo/PhuongLy-Mo.mp3" type="audio/mpeg">
+        <!-- <source src="https://archive.org/download/nhac-trung-thuy-nhhe/nhac-trung-thuy-ve-dep-tinh-yeu.mp3" type="audio/mpeg"> -->
+    
+    <button id="musicBtn" class="fixed top-4 right-4 z-[100] w-11 h-11 rounded-full bg-black/70 border border-white/30 flex items-center justify-center text-xl hover:scale-110 transition">
+        <i class="fa fa-volume-up text-cyan-300"></i>
+    </button>
+
+    <!-- ✅ MÀN HÌNH CHÀO MỪNG -->
+    <div id="welcomeScreen" class="fixed inset-0 z-50 bg-black flex flex-col items-center justify-center px-4">
+        <div class="rainbow-border p-[3px] rounded-2xl animate-glow-pulse">
+            <div class="bg-black rounded-2xl px-6 py-10 md:px-14 md:py-16 text-center">
+                <h1 class="text-[clamp(1.8rem,6vw,3.6rem)] font-extrabold text-green-400 text-glow-green animate-flicker animate-rainbow leading-tight">
+                    CHÀO MỪNG ĐẾN VỚI<br>SHOP ALL FREE FIRE
+                </h1>
+                <p class="mt-4 text-[clamp(1.2rem,4vw,2.2rem)] font-bold text-green-400 text-glow-green animate-flicker animate-rainbow">TRUNGSANG X CHEAT🚀</p>
+                <div class="mt-10 w-full max-w-md">
+                    <div class="h-3 w-full bg-gray-900 rounded-full overflow-hidden border border-green-500/40">
+                        <div id="loadingBar" class="h-full bg-gradient-to-r from-green-400 via-cyan-300 to-green-500 w-0 transition-all duration-70"></div>
+                    </div>
+                    <div class="mt-2 text-right text-green-300 text-glow-green"><span id="percentText">0</span>%</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ✅ NỘI DUNG CHÍNH -->
+    <main id="mainContent" class="hidden min-h-screen pb-28 pt-16 px-3 md:px-8">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-center text-2xl md:text-4xl font-extrabold mb-8 text-glow-green animate-rainbow">🛒 SHOP ALL FREE FIRE 🚀</h2>
+            <div class="rainbow-border p-[2.5px] rounded-2xl">
+                <div class="bg-black/90 rounded-2xl p-4 md:p-7 min-h-[420px]">
+                    
+                    <div id="tabLoader" class="hidden py-20 flex flex-col items-center gap-3">
+                        <div class="w-14 h-14 border-4 border-cyan-400 border-t-transparent rounded-full animate-spin-slow"></div>
+                        <p class="text-cyan-300">Đang tải dữ liệu...</p>
+                    </div>
+
+                    <!-- SHOP ALL -->
+                    <section data-tab="shop" class="tab-content">
+                        <h3 class="text-xl md:text-2xl font-bold text-tab1 mb-5">✨ DANH SÁCH SẢN PHẨM</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                            <div class="card-glow bg-gray-900/80 rounded-xl overflow-hidden"><img src="https://picsum.photos/seed/dripmenu/600/320" class="w-full h-44 object-cover" alt=""><div class="p-4"><h4 class="font-bold text-lg">DRIP MENU, PROXY ADR 🚀</h4></div></div>
+                            <div class="card-glow bg-gray-900/80 rounded-xl overflow-hidden"><img src="https://picsum.photos/seed/fluorite/600/320" class="w-full h-44 object-cover" alt=""><div class="p-4"><h4 class="font-bold text-lg">FLUORITE 🚀</h4></div></div>
+                            <div class="card-glow bg-gray-900/80 rounded-xl overflow-hidden"><img src="https://picsum.photos/seed/migullite/600/320" class="w-full h-44 object-cover" alt=""><div class="p-4"><h4 class="font-bold text-lg">MIGUL LITE 🚀</h4></div></div>
+                            <div class="card-glow bg-gray-900/80 rounded-xl overflow-hidden"><img src="https://picsum.photos/seed/migulpro/600/320" class="w-full h-44 object-cover" alt=""><div class="p-4"><h4 class="font-bold text-lg">MIGUL PRO 🚀</h4></div></div>
+                            <div class="card-glow bg-gray-900/80 rounded-xl overflow-hidden"><img src="https://picsum.photos/seed/proxyvip/600/320" class="w-full h-44 object-cover" alt=""><div class="p-4"><h4 class="font-bold text-lg">PROXY VIP V2 🚀 <span class="text-xs">(All AIM)</span></h4></div></div>
+                            <div class="card-glow bg-gray-900/80 rounded-xl overflow-hidden"><img src="https://picsum.photos/seed/esgin/600/320" class="w-full h-44 object-cover" alt=""><div class="p-4"><h4 class="font-bold text-lg">CHỨNG CHỈ 👑ESGIN💎</h4></div></div>
+                        </div>
+                    </section>
+
+                    <!-- GIÁ -->
+                    <section data-tab="price" class="tab-content hidden">
+                        <h3 class="text-xl md:text-2xl font-bold text-tab2 mb-5">💰 BẢNG GIÁ / ALL SẢN PHẨM</h3>
+                        <div class="space-y-4">
+                            <div class="card-glow bg-gray-900/80 rounded-xl p-4">
+                                <h4 class="font-bold text-tab2">🔹 SẢN PHẨM 1</h4>
+                                <p class="mt-2">✅ DRIP MENU ADR 🚀<br>180.000 VNĐ 7 DAY🛍️ | 350.000 VNĐ 30 DAY🛍️</p>
+                                <p class="mt-2">✅ PROXY ADR 🚀<br>80.000 VNĐ 1 DAY🛍️ | 160.000 VNĐ 7 DAY🛍️ | 320.000 VNĐ 30 DAY🛍️</p>
+                                <p class="text-green-300 mt-1">ANTIBAN ✅ | ALL ADR ✅</p>
+                            </div>
+                            <div class="card-glow bg-gray-900/80 rounded-xl p-4">
+                                <h4 class="font-bold text-tab2">🔹 SẢN PHẨM 2 — FLUORITE 🚀</h4>
+                                <p>120.000 VNĐ 1 DAY🛍️ | 280.000 VNĐ 7 DAY🛍️ | 520.000 VNĐ 30 DAY🛍️</p>
+                                <p class="text-green-300">ANTIBAN ✅ | TIPA ALL IOS ✅</p>
+                            </div>
+                            <div class="card-glow bg-gray-900/80 rounded-xl p-4">
+                                <h4 class="font-bold text-tab2">🔹 SẢN PHẨM 3</h4>
+                                <p>✅ MIGUL LITE 🚀<br>100.000 VNĐ 1 DAY🛍️ | 300.000 VNĐ 7 DAY🛍️ | 700.000 VNĐ 30 DAY🛍️</p>
+                                <p class="mt-2">✅ MIGUL PRO 🚀<br>25.000 VNĐ 1 GIỜ🛍️ | 170.000 VNĐ 1 DAY🛍️ | 310.000 VNĐ 7 DAY🛍️ | 715.000 VNĐ 30 DAY🛍️</p>
+                                <p class="text-green-300">ANTIBAN✅ | ALL IOS✅</p>
+                            </div>
+                            <div class="card-glow bg-gray-900/80 rounded-xl p-4">
+                                <h4 class="font-bold text-tab2">🔹 SẢN PHẨM 4 — PROXY VIP V2🚀 (ALL AIM)</h4>
+                                <p>30.000 VNĐ 1 DAY 🛍️ | 110.000 VNĐ 7 DAY🛍️ | 220.000 VNĐ 30 DAY🛍️</p>
+                            </div>
+                            <div class="card-glow bg-gray-900/80 rounded-xl p-4">
+                                <h4 class="font-bold text-tab2">🔹 SẢN PHẨM 5 — GÓI IPHONE / IPAD</h4>
+                                <ul class="list-disc pl-5 space-y-1 mt-2">
+                                    <li><b>80.000 VND🛍️</b> — Dùng ngay, Không bảo hành</li>
+                                    <li><b>140.000 VND🛍️</b> — Dùng ngay, BH 40 ngày</li>
+                                    <li><b>180.000 VND🛍️</b> — Dùng ngay, BH 300 ngày</li>
+                                </ul>
+                                <p class="text-yellow-300 mt-2">👉 Toàn bộ đều CHỨNG CHỈ 1 NĂM</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- CHỨC NĂNG -->
+                    <section data-tab="feature" class="tab-content hidden">
+                        <h3 class="text-xl md:text-2xl font-bold text-tab3 mb-5">⚙️ CHỨC NĂNG</h3>
+                        <div class="card-glow bg-gray-900/80 rounded-xl p-6 text-center">
+                            <p class="text-lg">Vì các chức năng khá dài và chi tiết 📋</p>
+                            <p class="mt-3 text-tab3 text-xl font-semibold">👉 LIÊN HỆ ADMIN ĐỂ ĐƯỢC TÌM HIỂU ĐẦY ĐỦ NHẤ 🚀</p>
+                        </div>
+                    </section>
+
+                    <!-- ADMIN -->
+                    <section data-tab="admin" class="tab-content hidden">
+                        <h3 class="text-xl md:text-2xl font-bold text-tab4 mb-5">👤 THÔNG TIN ADMIN</h3>
+                        <div class="card-glow bg-gray-900/80 rounded-xl p-6 space-y-4">
+                            <p class="text-lg">📞 <b>ZALO ADMIN:</b> <a href="https://zalo.me/0372822927" target="_blank" class="text-tab4 underline">0372822927</a></p>
+                            <p class="text-lg">💬 <b>BOX NHÓM:</b> <a href="https://zalo.me/g/myvfgfidweld9ovmd7t4" target="_blank" class="text-tab4 underline">zalo.me/g/myvfgfidweld9ovmd7t4</a></p>
+                            <div class="pt-3 border-t border-white/10 text-center text-yellow-200 text-lg">🛍️ VUI LÒNG LIÊN HỆ ADMIN ĐỂ MUA NHỮNG GÌ BẠN THÍCH 🛍️</div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- THANH TAB DƯỚI -->
+    <nav id="tabBar" class="hidden fixed bottom-0 inset-x-0 z-40 bg-black/90 backdrop-blur border-t border-white/10 px-2 py-2">
+        <div class="max-w-5xl mx-auto grid grid-cols-4 gap-2">
+            <button data-tabbtn="shop" class="tab-btn active glow-tab1 bg-tab1/10 text-tab1 rounded-xl py-2.5 text-sm md:text-base font-bold">🛒 SHOP ALL</button>
+            <button data-tabbtn="price" class="tab-btn glow-tab2 bg-tab2/10 text-tab2 rounded-xl py-2.5 text-sm md:text-base font-bold">💰 GIÁ/ALL SP</button>
+            <button data-tabbtn="feature" class="tab-btn glow-tab3 bg-tab3/10 text-tab3 rounded-xl py-2.5 text-sm md:text-base font-bold">⚙️ CHỨC NĂNG</button>
+            <button data-tabbtn="admin" class="tab-btn glow-tab4 bg-tab4/10 text-tab4 rounded-xl py-2.5 text-sm md:text-base font-bold">👤 ADMIN</button>
+        </div>
+    </nav>
+
+    <script>
+        // === LOAD 0→100% ===
+        const welcome=document.getElementById('welcomeScreen'),main=document.getElementById('mainContent'),tabBar=document.getElementById('tabBar');
+        const bar=document.getElementById('loadingBar'),txt=document.getElementById('percentText');
+        let p=0; const timer=setInterval(()=>{ p++; bar.style.width=p+'%'; txt.innerText=p; if(p>=100){ clearInterval(timer); setTimeout(()=>{ welcome.classList.add('hidden');main.classList.remove('hidden');tabBar.classList.remove('hidden'); },600); } },70);
+
+        // === NHẠC NỀN - ĐÃ SỬA LỖI: NẾU NHẠC LỖI WEB VẪN CHẠY ===
+        const music=document.getElementById('bgMusic'),mBtn=document.getElementById('musicBtn');
+        let musicOn=true; music.volume=0.35;
+        music.addEventListener('error',()=>{ console.log('Nhạc không load được, web vẫn chạy bình thường'); });
+        document.body.addEventListener('click',()=>{ if(music.paused) music.play().catch(()=>{}); },{once:true});
+        mBtn.addEventListener('click',e=>{
+            e.stopPropagation(); musicOn=!musicOn;
+            if(musicOn){ music.play().catch(()=>{}); mBtn.innerHTML='<i class="fa fa-volume-up text-cyan-300"></i>'; }
+            else{ music.pause(); mBtn.innerHTML='<i class="fa fa-volume-off text-gray-400"></i>'; }
+        });
+
+        // === CHUYỂN TAB ===
+        const btns=document.querySelectorAll('.tab-btn'),contents=document.querySelectorAll('.tab-content'),loader=document.getElementById('tabLoader');
+        const glow={shop:'glow-tab1',price:'glow-tab2',feature:'glow-tab3',admin:'glow-tab4'};
+        btns.forEach(btn=>btn.onclick=()=>{
+            const t=btn.dataset.tabbtn;
+            btns.forEach(b=>{b.classList.remove('active','ring-2','ring-white/70');Object.values(glow).forEach(g=>b.classList.remove(g))});
+            btn.classList.add('active','ring-2','ring-white/70',glow[t]);
+            contents.forEach(c=>c.classList.add('hidden')); loader.classList.remove('hidden');
+            setTimeout(()=>{ loader.classList.add('hidden'); document.querySelector(`[data-tab="${t}"]`).classList.remove('hidden'); window.scrollTo({top:0,behavior:'smooth'}) }, 1000+Math.random()*1500);
+        });
+    </script>
+</body>
+</html>
